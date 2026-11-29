@@ -1,0 +1,10 @@
+# Кэш Graphify и маркер с путём машины. Отчёт, graph.json и graph.html в git входят.
+graphify-out/cache/
+graphify-out/.graphify_root
+graphify-out/.graphify_analysis.json
+graphify-out/.graphify_build.json
+graphify-out/.graphify_partition_cache.json
+graphify-out/manifest.json
+.graphify/
+__pycache__/
+*.pyc
