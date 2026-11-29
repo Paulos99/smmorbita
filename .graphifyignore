@@ -1,0 +1,26 @@
+# Тяжёлые медиа и служебное. Скрипты оболочки в корне индексируются.
+assets/
+graphify-out/
+.specify/
+.cursor/
+specs/
+.git/
+*.webp
+*.png
+*.gif
+*.jpg
+*.jpeg
+*.ico
+*.svg
+*.ttf
+*.pfb
+*.woff
+*.woff2
+*.css
+*.pdf
+*.pptx
+*.docx
+.env
+.env.*
+*.pem
+*.key
