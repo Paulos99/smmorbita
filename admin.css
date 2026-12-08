@@ -328,3 +328,13 @@ body.menu-open{overflow:hidden}
 .game-art{width:112px;height:112px;object-fit:contain;transform:rotate(6deg);filter:drop-shadow(0 10px 22px #0008)}
 @media (prefers-reduced-motion:no-preference){.game-art{animation:game-float 5s ease-in-out infinite}@keyframes game-float{50%{transform:translateY(-6px) rotate(3deg)}}}
 @media (max-width:640px){.game-card{grid-template-columns:1fr;padding:18px}.game-art{position:absolute;right:10px;top:10px;width:72px;height:72px}.game-copy h2{padding-right:76px}.game-play{width:100%;min-height:48px}}
+.admin-footer{width:min(1180px,calc(100% - 48px));margin:0 auto;padding:18px 0 calc(22px + env(safe-area-inset-bottom));border-top:1px solid #3c3c3c}
+.footer-contacts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:0;font-style:normal;font-size:15px;line-height:1.35}
+.footer-contacts a{color:#9ec4f5;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.footer-contacts a:hover{color:#d6e8ff}
+.footer-contacts a[href^="tel:"]{white-space:nowrap}
+.footer-contacts a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(max-width:640px){
+  .admin-footer{width:calc(100% - 32px)}
+  .footer-contacts{flex-direction:column;align-items:flex-start;gap:0;font-size:16px}
+}

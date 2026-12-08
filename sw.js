@@ -1,4 +1,4 @@
-const CACHE = 'smm-shell-v21';
+const CACHE = 'smm-shell-v22';
 const SHELL = [
   './',
   './index.html',
