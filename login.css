@@ -69,3 +69,14 @@ footer{padding-bottom:max(24px,env(safe-area-inset-bottom))}
 .install-hint button{min-height:44px;border-radius:999px;border:1px solid #4a4a4a;background:#242424;color:#f4f4eb;padding:8px 14px;font:600 15px/1.2 Inter,Arial,sans-serif}
 .install-hint .install-go{background:#335f95;border-color:#6599d9;color:#fff}
 .install-hint .install-dismiss{width:44px;padding:0;flex:0 0 44px}
+footer{flex-wrap:wrap;align-items:center}
+.footer-contacts{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:0;font-style:normal;font-size:15px;letter-spacing:0;line-height:1.35}
+.footer-contacts a{color:#9ec4f5;text-decoration:underline;text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.footer-contacts a:hover{color:#d6e8ff}
+.footer-contacts a[href^="tel:"]{white-space:nowrap}
+.footer-contacts a[href^="mailto:"]{overflow-wrap:anywhere}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:800px){
+  footer{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  .footer-contacts{flex-direction:column;align-items:flex-start;gap:0;width:100%;font-size:16px}
+}
